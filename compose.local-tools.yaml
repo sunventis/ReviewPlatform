@@ -1,0 +1,6 @@
+# Optional local administration override. Use only when SSMS or another host
+# database client must connect; the main compose.yaml publishes no SQL port.
+services:
+  database:
+    ports:
+      - "127.0.0.1:${MSSQL_HOST_PORT:-14330}:1433"

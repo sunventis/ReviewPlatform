@@ -1,0 +1,58 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.tsbuildinfo
+.output
+.vinxi
+.tanstack/**
+.nitro
+*.local
+
+# Local environment files may contain database, bootstrap, SMTP and API secrets.
+# Keep only sanitized templates in source control.
+.env
+.env.*
+!.env.example
+!*.env.example
+
+# Local secret and certificate material
+secrets/
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local database backups and Docker runtime data
+backups/
+*.bak
+
+# Local .NET restore, publish and isolated test profiles
+artifacts/
+.dotnet-home/
+.nuget-profile/
+.runtime-profile/
+.workspace/
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

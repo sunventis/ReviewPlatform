@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ReviewPlatform.Api/ReviewPlatform.Api.csproj" />
+    <Project Path="src/ReviewPlatform.Application/ReviewPlatform.Application.csproj" />
+    <Project Path="src/ReviewPlatform.Domain/ReviewPlatform.Domain.csproj" />
+    <Project Path="src/ReviewPlatform.Infrastructure/ReviewPlatform.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ReviewPlatform.IntegrationTests/ReviewPlatform.IntegrationTests.csproj" />
+    <Project Path="tests/ReviewPlatform.UnitTests/ReviewPlatform.UnitTests.csproj" />
+  </Folder>
+</Solution>

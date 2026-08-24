@@ -1,0 +1,415 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.infrastructure\\health\\databasehealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|solutionrelative:src\\reviewplatform.infrastructure\\health\\databasehealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.infrastructure\\identity\\useraccountprovisioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|solutionrelative:src\\reviewplatform.infrastructure\\identity\\useraccountprovisioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.infrastructure\\identity\\platformbootstrapgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|solutionrelative:src\\reviewplatform.infrastructure\\identity\\platformbootstrapgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.infrastructure\\identity\\authenticationidentitygateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|solutionrelative:src\\reviewplatform.infrastructure\\identity\\authenticationidentitygateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.infrastructure\\identity\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|solutionrelative:src\\reviewplatform.infrastructure\\identity\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.infrastructure\\identity\\usermanagementidentitygateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|solutionrelative:src\\reviewplatform.infrastructure\\identity\\usermanagementidentitygateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E362E7D4-B28B-54CD-B213-52770828ABEC}|src\\ReviewPlatform.Domain\\ReviewPlatform.Domain.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.domain\\auditing\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E362E7D4-B28B-54CD-B213-52770828ABEC}|src\\ReviewPlatform.Domain\\ReviewPlatform.Domain.csproj|solutionrelative:src\\reviewplatform.domain\\auditing\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FB24897-92B8-6349-EAD0-6CA10A000C48}|src\\ReviewPlatform.Application\\ReviewPlatform.Application.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.application\\abstractions\\tenancy\\icurrenttenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FB24897-92B8-6349-EAD0-6CA10A000C48}|src\\ReviewPlatform.Application\\ReviewPlatform.Application.csproj|solutionrelative:src\\reviewplatform.application\\abstractions\\tenancy\\icurrenttenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FB24897-92B8-6349-EAD0-6CA10A000C48}|src\\ReviewPlatform.Application\\ReviewPlatform.Application.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.application\\abstractions\\persistence\\itransactionexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FB24897-92B8-6349-EAD0-6CA10A000C48}|src\\ReviewPlatform.Application\\ReviewPlatform.Application.csproj|solutionrelative:src\\reviewplatform.application\\abstractions\\persistence\\itransactionexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FB24897-92B8-6349-EAD0-6CA10A000C48}|src\\ReviewPlatform.Application\\ReviewPlatform.Application.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.application\\abstractions\\environment\\iapplicationenvironment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FB24897-92B8-6349-EAD0-6CA10A000C48}|src\\ReviewPlatform.Application\\ReviewPlatform.Application.csproj|solutionrelative:src\\reviewplatform.application\\abstractions\\environment\\iapplicationenvironment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\endpoints\\platformendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\endpoints\\platformendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\endpoints\\operationsendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\endpoints\\operationsendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\endpoints\\locationendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\endpoints\\locationendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\endpoints\\feedbackendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\endpoints\\feedbackendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\endpoints\\businessendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\endpoints\\businessendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\endpoints\\authendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\endpoints\\authendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|solutionrelative:src\\reviewplatform.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\endpoints\\touchpointendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\endpoints\\touchpointendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.infrastructure\\persistence\\configurations\\auditlogconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77EB308-60EC-BE16-5AA3-3EC414427BBC}|src\\ReviewPlatform.Infrastructure\\ReviewPlatform.Infrastructure.csproj|solutionrelative:src\\reviewplatform.infrastructure\\persistence\\configurations\\auditlogconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\security\\antiforgeryendpointextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\security\\antiforgeryendpointextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\middleware\\tenantresolutionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\middleware\\tenantresolutionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|c:\\users\\h\u00FCseyin\\desktop\\project-export\\backend\\src\\reviewplatform.api\\errors\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB70BD9-FC62-678A-010C-C5399E3607C3}|src\\ReviewPlatform.Api\\ReviewPlatform.Api.csproj|solutionrelative:src\\reviewplatform.api\\errors\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseHealthCheck.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Health\\DatabaseHealthCheck.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Infrastructure\\Health\\DatabaseHealthCheck.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Health\\DatabaseHealthCheck.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Infrastructure\\Health\\DatabaseHealthCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T19:11:36.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserAccountProvisioner.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\UserAccountProvisioner.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Infrastructure\\Identity\\UserAccountProvisioner.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\UserAccountProvisioner.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Infrastructure\\Identity\\UserAccountProvisioner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T19:11:29.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlatformBootstrapGateway.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\PlatformBootstrapGateway.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Infrastructure\\Identity\\PlatformBootstrapGateway.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\PlatformBootstrapGateway.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Infrastructure\\Identity\\PlatformBootstrapGateway.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T19:11:28.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Infrastructure\\Identity\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\ApplicationUser.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Infrastructure\\Identity\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T19:11:25.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserManagementIdentityGateway.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\UserManagementIdentityGateway.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Infrastructure\\Identity\\UserManagementIdentityGateway.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\UserManagementIdentityGateway.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Infrastructure\\Identity\\UserManagementIdentityGateway.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T19:11:23.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthenticationIdentityGateway.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\AuthenticationIdentityGateway.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Infrastructure\\Identity\\AuthenticationIdentityGateway.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Identity\\AuthenticationIdentityGateway.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Infrastructure\\Identity\\AuthenticationIdentityGateway.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T19:11:16.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Domain\\Auditing\\AuditLog.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Domain\\Auditing\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Domain\\Auditing\\AuditLog.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Domain\\Auditing\\AuditLog.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T17:14:32.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICurrentTenant.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Application\\Abstractions\\Tenancy\\ICurrentTenant.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Application\\Abstractions\\Tenancy\\ICurrentTenant.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Application\\Abstractions\\Tenancy\\ICurrentTenant.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Application\\Abstractions\\Tenancy\\ICurrentTenant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T17:14:24.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITransactionExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Application\\Abstractions\\Persistence\\ITransactionExecutor.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Application\\Abstractions\\Persistence\\ITransactionExecutor.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Application\\Abstractions\\Persistence\\ITransactionExecutor.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Application\\Abstractions\\Persistence\\ITransactionExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T17:14:20.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IApplicationEnvironment.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Application\\Abstractions\\Environment\\IApplicationEnvironment.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Application\\Abstractions\\Environment\\IApplicationEnvironment.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Application\\Abstractions\\Environment\\IApplicationEnvironment.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Application\\Abstractions\\Environment\\IApplicationEnvironment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T17:14:14.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlatformEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\PlatformEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Endpoints\\PlatformEndpoints.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\PlatformEndpoints.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Endpoints\\PlatformEndpoints.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T17:14:06.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OperationsEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\OperationsEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Endpoints\\OperationsEndpoints.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\OperationsEndpoints.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Endpoints\\OperationsEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T17:14:05.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FeedbackEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\FeedbackEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Endpoints\\FeedbackEndpoints.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\FeedbackEndpoints.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Endpoints\\FeedbackEndpoints.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T17:14:02.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\AuthEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Endpoints\\AuthEndpoints.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\AuthEndpoints.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Endpoints\\AuthEndpoints.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T16:03:26.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T15:57:16.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TouchpointEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\TouchpointEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Endpoints\\TouchpointEndpoints.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\TouchpointEndpoints.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Endpoints\\TouchpointEndpoints.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T15:57:08.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LocationEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\LocationEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Endpoints\\LocationEndpoints.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\LocationEndpoints.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Endpoints\\LocationEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T15:57:03.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BusinessEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\BusinessEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Endpoints\\BusinessEndpoints.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Endpoints\\BusinessEndpoints.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Endpoints\\BusinessEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T15:43:49.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuditLogConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Persistence\\Configurations\\AuditLogConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Infrastructure\\Persistence\\Configurations\\AuditLogConfiguration.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Infrastructure\\Persistence\\Configurations\\AuditLogConfiguration.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Infrastructure\\Persistence\\Configurations\\AuditLogConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T15:38:30.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\appsettings.json",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-22T13:52:02.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AntiforgeryEndpointExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Security\\AntiforgeryEndpointExtensions.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Security\\AntiforgeryEndpointExtensions.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Security\\AntiforgeryEndpointExtensions.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Security\\AntiforgeryEndpointExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T12:57:18.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TenantResolutionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Middleware\\TenantResolutionMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Middleware\\TenantResolutionMiddleware.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Middleware\\TenantResolutionMiddleware.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Middleware\\TenantResolutionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T12:57:13.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Errors\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Errors\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Errors\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Errors\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T12:57:09.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ReviewPlatform.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Desktop\\project-export\\backend\\src\\ReviewPlatform.Api\\Program.cs",
+              "RelativeToolTip": "src\\ReviewPlatform.Api\\Program.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T10:45:55.698Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

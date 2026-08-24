@@ -1,0 +1,35 @@
+# Source-control and editor metadata
+.git
+.gitignore
+.vscode
+.idea
+
+# Secrets and local configuration
+.env
+.env.*
+secrets
+*.pfx
+*.p12
+*.pem
+*.key
+*.bak
+backups
+
+# .NET build/test output and local caches
+**/bin
+**/obj
+**/TestResults
+**/coverage
+.dotnet-home
+.nuget-profile
+.runtime-profile
+artifacts
+tests
+docs
+*.user
+*.suo
+*.log
+
+# Docker files do not need to be copied into the image build context
+compose*.yml
+compose*.yaml

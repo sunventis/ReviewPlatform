@@ -1,0 +1,39 @@
+# Source-control and editor metadata
+.git
+.gitignore
+.vscode
+.idea
+.workspace
+.wrangler
+.tanstack
+
+# Secrets and local configuration must never enter the build context
+.env
+.env.*
+secrets
+*.pfx
+*.p12
+*.pem
+*.key
+*.bak
+backups
+
+# Frontend dependencies, generated output and diagnostics
+node_modules
+.output
+.nitro
+.vinxi
+dist
+dist-ssr
+coverage
+logs
+*.log
+tsconfig.tsbuildinfo
+
+# The frontend image uses the repository root as its build context.
+# Backend sources are built through backend/Dockerfile with backend as context.
+backend
+
+# Host and OS noise
+.DS_Store
+Thumbs.db

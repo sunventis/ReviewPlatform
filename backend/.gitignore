@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.dotnet-home/
+.nuget-profile/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+appsettings.Local.json
+.env
+TestResults/

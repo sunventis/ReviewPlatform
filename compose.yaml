@@ -1,0 +1,172 @@
+name: nplatform
+
+services:
+  database:
+    image: ${NPLATFORM_SQL_IMAGE:-mcr.microsoft.com/mssql/server:2025-CU8-ubuntu-24.04}
+    restart: unless-stopped
+    stop_grace_period: 30s
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: ${MSSQL_PID:-Developer}
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?MSSQL_SA_PASSWORD must be set in the local .env file}
+      MSSQL_MEMORY_LIMIT_MB: ${MSSQL_MEMORY_LIMIT_MB:-3072}
+    volumes:
+      - sql-data:/var/opt/mssql
+    networks:
+      - backend
+    mem_limit: 4g
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          /opt/mssql-tools18/bin/sqlcmd
+          -S localhost
+          -U sa
+          -P "$$MSSQL_SA_PASSWORD"
+          -C
+          -Q "SELECT 1"
+          -b
+          -o /dev/null
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 40s
+
+  migrations:
+    image: nplatform-api-migrations:local
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: migrations
+      args:
+        DOTNET_SDK_IMAGE: ${NPLATFORM_DOTNET_SDK_IMAGE:-mcr.microsoft.com/dotnet/sdk:10.0.302-noble}
+        DOTNET_ASPNET_IMAGE: ${NPLATFORM_DOTNET_ASPNET_IMAGE:-mcr.microsoft.com/dotnet/aspnet:10.0.10-noble}
+    restart: "no"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__DefaultConnection: >-
+        Server=database,1433;Database=ReviewPlatform;User ID=sa;Password=${MSSQL_SA_PASSWORD:?MSSQL_SA_PASSWORD must be set in the local .env file};Encrypt=True;TrustServerCertificate=True;MultipleActiveResultSets=True
+    depends_on:
+      database:
+        condition: service_healthy
+    networks:
+      - backend
+    security_opt:
+      - no-new-privileges:true
+
+  api:
+    image: nplatform-api:local
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: runtime
+      args:
+        DOTNET_SDK_IMAGE: ${NPLATFORM_DOTNET_SDK_IMAGE:-mcr.microsoft.com/dotnet/sdk:10.0.302-noble}
+        DOTNET_ASPNET_IMAGE: ${NPLATFORM_DOTNET_ASPNET_IMAGE:-mcr.microsoft.com/dotnet/aspnet:10.0.10-noble}
+    restart: unless-stopped
+    init: true
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ConnectionStrings__DefaultConnection: >-
+        Server=database,1433;Database=ReviewPlatform;User ID=sa;Password=${MSSQL_SA_PASSWORD:?MSSQL_SA_PASSWORD must be set in the local .env file};Encrypt=True;TrustServerCertificate=True;MultipleActiveResultSets=True
+      Cors__AllowedOrigins__0: ${CORS_ALLOWED_ORIGIN:-http://localhost:8080}
+      PublicApp__BaseUrl: ${PUBLIC_APP_BASE_URL:-http://localhost:8080}
+      DataProtection__ApplicationName: ${DATA_PROTECTION_APPLICATION_NAME:-NPlatform}
+      DataProtection__KeysPath: /var/lib/nplatform/data-protection-keys
+      Bootstrap__Key: ${BOOTSTRAP_KEY:?BOOTSTRAP_KEY must be set in the local .env file}
+      Security__AbuseSignalPepper: ${ABUSE_SIGNAL_PEPPER:?ABUSE_SIGNAL_PEPPER must be set in the local .env file}
+      Security__SecureCookies: ${SECURE_COOKIES:-false}
+      Security__ExposeOneTimeLinks: ${EXPOSE_ONE_TIME_LINKS:-true}
+      Email__Enabled: ${EMAIL_ENABLED:-false}
+      Email__Host: ${EMAIL_HOST:-}
+      Email__Port: ${EMAIL_PORT:-587}
+      Email__UseSsl: ${EMAIL_USE_SSL:-true}
+      Email__UserName: ${EMAIL_USERNAME:-}
+      Email__Password: ${EMAIL_PASSWORD:-}
+      Email__FromAddress: ${EMAIL_FROM_ADDRESS:-}
+      Monitoring__AlertWebhookUrl: ${MONITORING_ALERT_WEBHOOK_URL:-}
+      DatabaseBackup__Enabled: ${DATABASE_BACKUP_ENABLED:-false}
+    depends_on:
+      database:
+        condition: service_healthy
+      migrations:
+        condition: service_completed_successfully
+    expose:
+      - "8080"
+    volumes:
+      - data-protection-keys:/var/lib/nplatform/data-protection-keys
+    networks:
+      - backend
+    mem_limit: 1g
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - curl --fail --silent --show-error http://127.0.0.1:8080/health/ready > /dev/null || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  frontend:
+    image: nplatform-frontend:local
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        BUN_IMAGE: ${NPLATFORM_BUN_IMAGE:-oven/bun:1.3.14-alpine}
+        NODE_IMAGE: ${NPLATFORM_NODE_IMAGE:-node:24.14.1-alpine3.22}
+        VITE_API_URL: ""
+    restart: unless-stopped
+    init: true
+    expose:
+      - "3000"
+    networks:
+      - frontend
+    mem_limit: 512m
+    security_opt:
+      - no-new-privileges:true
+
+  gateway:
+    image: nplatform-gateway:local
+    build:
+      context: ./gateway
+      dockerfile: Dockerfile
+      args:
+        NGINX_IMAGE: ${NPLATFORM_NGINX_IMAGE:-nginx:1.30.4-alpine3.24}
+    restart: unless-stopped
+    init: true
+    depends_on:
+      api:
+        condition: service_healthy
+      frontend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${GATEWAY_HTTP_PORT:-8080}:8080"
+    networks:
+      - frontend
+      - backend
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,mode=1777
+    mem_limit: 128m
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  backend:
+    name: nplatform_backend
+    driver: bridge
+  frontend:
+    name: nplatform_frontend
+    driver: bridge
+
+volumes:
+  sql-data:
+    name: nplatform_sql_data
+  data-protection-keys:
+    name: nplatform_data_protection_keys

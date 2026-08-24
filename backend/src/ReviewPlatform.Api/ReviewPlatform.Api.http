@@ -1,0 +1,91 @@
+@host = https://localhost:7257
+@csrf = CSRF_RESPONSE_TOKEN
+@bootstrapKey = CHANGE_WITH_ENVIRONMENT_VALUE
+
+GET {{host}}/api/v1/system
+Accept: application/json
+
+###
+
+GET {{host}}/health/live
+
+###
+
+GET {{host}}/health/ready
+
+### Get CSRF token; the client must retain the response cookie
+
+GET {{host}}/api/v1/auth/csrf
+
+### One-time platform admin bootstrap
+
+POST {{host}}/api/v1/setup/bootstrap
+Content-Type: application/json
+X-CSRF-TOKEN: {{csrf}}
+X-Bootstrap-Key: {{bootstrapKey}}
+
+{
+  "email": "admin@example.com",
+  "displayName": "Platform Admin",
+  "password": "CHANGE_WITH_A_STRONG_PASSWORD"
+}
+
+### Tenant user login
+
+POST {{host}}/api/v1/auth/login
+Content-Type: application/json
+X-CSRF-TOKEN: {{csrf}}
+
+{
+  "email": "owner@example.com",
+  "password": "CHANGE_WITH_A_STRONG_PASSWORD",
+  "tenantSlug": "brew-group",
+  "rememberMe": false
+}
+
+### Create touchpoint (authenticated TenantOwner/Manager)
+
+POST {{host}}/api/v1/touchpoints
+Content-Type: application/json
+X-CSRF-TOKEN: {{csrf}}
+
+{
+  "locationId": "00000000-0000-0000-0000-000000000000",
+  "name": "Masa 12",
+  "code": "M12",
+  "type": "Table"
+}
+
+### Create/rotate QR; copy the returned surveyUrl immediately
+
+POST {{host}}/api/v1/qr-codes
+Content-Type: application/json
+X-CSRF-TOKEN: {{csrf}}
+
+{
+  "touchpointId": "00000000-0000-0000-0000-000000000000",
+  "expiresAtUtc": null
+}
+
+### Resolve printed QR
+
+GET {{host}}/api/v1/public/surveys/QR_TOKEN
+
+### Start anonymous survey session
+
+POST {{host}}/api/v1/public/surveys/QR_TOKEN/sessions
+
+### Submit feedback
+
+POST {{host}}/api/v1/public/survey-sessions/feedback
+Content-Type: application/json
+
+{
+  "sessionToken": "SESSION_TOKEN",
+  "rating": 5,
+  "message": "Çok memnun kaldım.",
+  "categories": ["Service", "FoodQuality"],
+  "contactEmail": null,
+  "contactPhone": null,
+  "contactConsent": false
+}
